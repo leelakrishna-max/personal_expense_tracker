@@ -26,3 +26,12 @@ A Python-based console application to manage personal expenses.
 4. Run the following command:
 
 python main.py
+
+## User Interface
+
+This project uses a Command-Line Interface (CLI).
+Users interact with the application through a terminal-based menu.
+
+## Application Screenshot
+
+![Expense Tracker Menu](expense-tracker-menu.png)
