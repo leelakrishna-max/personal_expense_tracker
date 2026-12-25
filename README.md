@@ -34,4 +34,4 @@ Users interact with the application through a terminal-based menu.
 
 ## Application Screenshot
 
-![Expense Tracker Menu](expense-tracker-menu.png)
+![Expense Tracker Menu](expense-tracker-menu.png.jpg)
