@@ -1,0 +1,20 @@
+[
+    {
+        "amount": 1000,
+        "category": "fashion",
+        "description": "clothes",
+        "date": "2026-12-25"
+    },
+    {
+        "amount": 100,
+        "category": "food",
+        "description": "meals",
+        "date": "2026-12-25"
+    },
+    {
+        "amount": 1500,
+        "category": "fun",
+        "description": "wonderland",
+        "date": "2026-12-25"
+    }
+]
